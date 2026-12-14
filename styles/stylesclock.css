@@ -1,0 +1,13 @@
+#countdown {
+    background-color: #dafca3;
+    color: rgb(34, 116, 52);
+    text-align: center;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 450px;
+    border-radius: 8px;
+}
+
+#timer {
+    font-size: 22px;
+}

@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+#map {
+    width: 80%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #faa843;
+    margin: 10px auto;
+}
